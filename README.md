@@ -1,31 +1,36 @@
 # Ruaa Diab
 
-CS graduate from Birzeit University (June 2026), based in Ramallah. I build backend systems in Java and Python, and my favorite work so far has been close to the hardware: my graduation project was a wearable fall detection device running a CNN-BiLSTM model on an ESP32 (97.21% accuracy on SisFall). Right now I'm going deeper into C and embedded systems.
+**Software engineer (backend + ML) · CS graduate, Birzeit University · Ramallah**
 
-## Things I've built
+I build backend systems in Java and Python, and my favorite work happens close to the hardware.
+My graduation project was a wearable fall detection device: a CNN-BiLSTM model running on ESP32, 97.21% accuracy on SisFall.
+Currently going deeper into C and embedded systems.
 
-**Sentinel — wearable fall detection** (graduation project)
-Data pipeline and CNN-BiLSTM model in TensorFlow/Keras, 6-channel MPU6500 sensor input, running on ESP32 under real-time constraints. Wrote the validation scripts that caught a windowing bug corrupting the training labels.
+`Python` `Java` `C` `Bash` `Spring Boot` `TensorFlow/Keras` `PyTorch` `PostgreSQL` `MongoDB` `Docker` `Ubuntu`
 
-**Spring Security sandbox**
-Built during my internship at Exalt Technologies to understand auth properly instead of just patching it: basic auth, roles, permissions, with a notes file where I explained each mechanism to myself as it clicked.
+---
 
-**Healthcare appointment system**
-Spring Boot, JWT auth, role-based access, PostgreSQL and MongoDB, Docker.
+### Projects
 
-**ILM reservation system**
-A live booking system I built and ran for a learning center for three years. 200+ monthly users, real client, real consequences when it broke.
+| | |
+|---|---|
+| **[Sentinel](#) · wearable fall detection** | CNN-BiLSTM on 6-channel MPU6500 data, deployed on ESP32 under real-time constraints. Wrote the validation scripts that caught a windowing bug corrupting training labels. `Python` `Keras` `ESP32` |
+| **[security](https://github.com/ruaa-diab/security) · Spring Security sandbox** | Built during my Exalt internship to understand auth properly: roles, permissions, and a notes file explaining each mechanism in my own words. `Java` `Spring` |
+| **Healthcare appointment system** | JWT auth, role-based access, PostgreSQL + MongoDB, containerized. `Java` `Spring Boot` `Docker` |
+| **ILM reservation system** | Live booking system I built and ran for a real client for three years. 200+ monthly users. `Java` `SQL` |
 
-## Background
+---
 
-Backend intern at Exalt Technologies (2025): Spring Boot services, JUnit/Mockito testing, JMeter load testing. Before and during my degree I tutored math and physics at ILM for three years.
+### Background
 
-Daily driver: Ubuntu. Comfortable in the shell, Bash scripts included.
+Backend intern at **Exalt Technologies** (2025): Spring Boot services, JUnit/Mockito, JMeter load testing.
+Three years tutoring math and physics at ILM while carrying a full course load.
+Daily driver: Ubuntu, three years and counting.
 
-## Now
+### Now
 
-Sharpening C, building on ESP32, and grinding graph problems on LeetCode.
+Sharpening C · building on ESP32 · LeetCode graphs and trees
 
-## Contact
+![Ruaa's GitHub stats](https://github-readme-stats.vercel.app/api?username=ruaa-diab&show_icons=true&theme=default&hide_rank=true)
 
-[LinkedIn](https://linkedin.com/in/ruaa-diab-31a6b332a) · ruaadiab2002@gmail.com · [LeetCode](https://leetcode.com/ruaadiab)
+📫 [LinkedIn](https://linkedin.com/in/ruaa-diab-31a6b332a) · ruaadiab2002@gmail.com
