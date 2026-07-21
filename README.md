@@ -27,10 +27,4 @@ Backend intern at **Exalt Technologies** (2025): Spring Boot services, JUnit/Moc
 Three years tutoring math and physics at ILM while carrying a full course load.
 Daily driver: Ubuntu, three years and counting.
 
-### Now
-
-Sharpening C · building on ESP32 · LeetCode graphs and trees
-
-![Ruaa's GitHub stats](https://github-readme-stats.vercel.app/api?username=ruaa-diab&show_icons=true&theme=default&hide_rank=true)
-
 📫 [LinkedIn](https://linkedin.com/in/ruaa-diab-31a6b332a) · ruaadiab2002@gmail.com
