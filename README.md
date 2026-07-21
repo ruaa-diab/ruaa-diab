@@ -14,7 +14,7 @@ Currently going deeper into C and embedded systems.
 
 | | |
 |---|---|
-| **[Sentinel](#) · wearable fall detection** | CNN-BiLSTM on 6-channel MPU6500 data, deployed on ESP32 under real-time constraints. Wrote the validation scripts that caught a windowing bug corrupting training labels. `Python` `Keras` `ESP32` |
+| **[Sentinel · wearable fall detection](https://github.com/raghadjam/IoT-BasedFallDetectionSystem)** | Graduation project, built with a teammate. CNN-BiLSTM on 6-channel MPU6500 data, deployed on ESP32 under real-time constraints. Wrote the validation scripts that caught a windowing bug corrupting training labels. `Python` `Keras` `ESP32` |
 | **[security](https://github.com/ruaa-diab/security) · Spring Security sandbox** | Built during my Exalt internship to understand auth properly: roles, permissions, and a notes file explaining each mechanism in my own words. `Java` `Spring` |
 | **Healthcare appointment system** | JWT auth, role-based access, PostgreSQL + MongoDB, containerized. `Java` `Spring Boot` `Docker` |
 | **ILM reservation system** | Live booking system I built and ran for a real client for three years. 200+ monthly users. `Java` `SQL` |
