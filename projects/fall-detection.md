@@ -4,7 +4,7 @@ Graduation project, Birzeit University, 2026. Team of three.
 
 A small wearable that notices when someone falls, asks them if they're okay, and alerts a caregiver if they aren't. It's meant for elderly people who live alone, so missing a real fall is the worst mistake it can make.
 
-The code is in a private team repository. I'm happy to walk through it: [ruaadiab2002@gmail.com](mailto:ruaadiab2002@gmail.com).
+The code is in a private team repository.
 
 ## How it works
 
@@ -49,9 +49,9 @@ Sensitivity is the share of real falls it catches, and it's the number we cared 
 
 Two people is a small test group. The next step would be testing with more people wearing the real device, especially elderly people.
 
-## What I did
+## What we did
 
-I built the data pipeline and the model, trained it, reworked the backend, and co-wrote and tested the ESP32 firmware. My two teammates worked on the hardware, the firmware and the first version of the backend.
+We built the device and wrote its ESP32 firmware, recorded our own movement data, built the data pipeline, trained the model, and wrote the backend that runs it and sends the alerts.
 
 `Python` `TensorFlow/Keras` `NumPy` `SciPy` `FastAPI` `SQLite` `C++` `PlatformIO` `ESP32` `MPU6500`
 
