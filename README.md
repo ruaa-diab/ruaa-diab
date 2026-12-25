@@ -1,49 +1,34 @@
-<p align="center">
-  <img src="assets/header.svg" width="100%" alt="Ruaa Diab, backend engineer in Ramallah, Palestine. An acceleration signal shows walking, then a fall above 2.5 g, then the question: Are you okay?">
+<img src="assets/header.svg" width="100%" alt="Ruaa Diab, backend engineer in Ramallah, Palestine. A motion signal runs under the name. When it spikes, the b falls over and a bubble asks: are you okay?">
+
+I write backends in Java and Python. I like the part where the rules get complicated: drivers who have to stop on time, patients who should only see their own records, a device that has to know a fall from someone sitting down hard.
+
+Every picture below is a project, and it opens the code.
+
+<p>
+<a href="projects/fall-detection.md"><img src="assets/fall-detection.svg" width="49%" alt="Wearable fall detection, my graduation project"></a>
+<a href="https://github.com/ruaa-diab/eld-trip-planner"><img src="assets/eld-trip-planner.svg" width="49%" alt="ELD Trip Planner"></a>
+<a href="https://github.com/ruaa-diab/car-rental"><img src="assets/autora.svg" width="49%" alt="Autora, a car rental platform"></a>
+<a href="https://github.com/ruaa-diab/Smart-Healthcare-Appointment-System"><img src="assets/healthcare.svg" width="49%" alt="Smart Healthcare Appointment System"></a>
+<a href="https://github.com/ruaa-diab/task-api"><img src="assets/task-api.svg" width="49%" alt="Task API"></a>
+<a href="https://github.com/ruaa-diab/event-notification-system"><img src="assets/event-notifications.svg" width="49%" alt="Event notification system"></a>
 </p>
 
-I'm a computer science graduate from Birzeit University (July 2026). I write backends in Java and Python, and I like the part where rules get complicated: bookings that can't overlap, drivers who have to stop on time, patients who should only see their own records.
+**[Fall detection](projects/fall-detection.md)** was my graduation project at Birzeit, in a team of three. An ESP32 on the body notices a hard impact, a neural network decides if it was a fall, and the device asks out loud before it alerts anyone. `Python` `TensorFlow` `FastAPI` `C++`
 
-The signal up there is what my graduation project listens to. Someone walks, someone falls, and the device asks if they're okay.
+**[ELD Trip Planner](https://github.com/ruaa-diab/eld-trip-planner)** turns the US driving-hours rules into a trip a driver can legally do, then fills in his logbook. The grid in the picture is a real day from it. [Try it](https://eld-trip-planner-e3wv.vercel.app). `Python` `Django` `React`
 
-## Projects
+**[Autora](https://github.com/ruaa-diab/car-rental)** is a car rental platform, 96 endpoints and a 39-screen app for customers, employees, managers and admins. `Java` `Spring Boot` `PostgreSQL` `Flutter`
 
-**[Wearable fall detection](projects/fall-detection.md)** · graduation project, team of three<br>
-An ESP32 with a motion sensor watches for hard impacts. A CNN-BiLSTM model then decides whether it was really a fall, and the device asks the person out loud before alerting a caregiver. 97.21% accuracy and 98.78% sensitivity on people from the SisFall dataset the model had never seen.<br>
-`Python` `TensorFlow/Keras` `FastAPI` `C++` `ESP32`
+**[Healthcare appointments](https://github.com/ruaa-diab/Smart-Healthcare-Appointment-System)** was the final project of my internship at Exalt Technologies. The dots in the picture are its real permission table. `Java` `Spring Security` `PostgreSQL` `MongoDB` `Docker`
 
-**[ELD Trip Planner](https://github.com/ruaa-diab/eld-trip-planner)** · [live app](https://eld-trip-planner-e3wv.vercel.app)<br>
-Plans a truck trip under the US Hours of Service rules and fills in the driver's daily logs. The rules engine simulates the whole trip, and a separate validator checks the result before anyone sees it. 139 tests.<br>
-`Python` `Django REST Framework` `React`
+**[Task API](https://github.com/ruaa-diab/task-api)** grows by one assignment at a time in the FlyRank AI internship. So far: login, a search index, Docker, and an MCP server so AI apps can use it. `Python` `FastAPI` `PostgreSQL` `Redis`
 
-**[Autora](https://github.com/ruaa-diab/car-rental)** · car rental platform<br>
-Backend and mobile app, built alone. Customers book, field employees inspect cars, managers follow the business. 96 endpoints and 39 screens.<br>
-`Java` `Spring Boot` `PostgreSQL` `Flutter`
+**[Event notifications](https://github.com/ruaa-diab/event-notification-system)** was my first task at Exalt: design patterns in plain Java, with 75 tests. `Java` `JUnit`
 
-**[Smart Healthcare Appointment System](https://github.com/ruaa-diab/Smart-Healthcare-Appointment-System)** · final project of my internship at Exalt Technologies<br>
-Appointments, prescriptions and medical records, with three roles and 20 separate permissions deciding who can do what.<br>
-`Java` `Spring Security` `PostgreSQL` `MongoDB` `Docker`
+There's also a small [Android trip checklist](https://github.com/ruaa-diab/tripplanner).
 
-**[Task API](https://github.com/ruaa-diab/task-api)** · FlyRank AI internship, still growing<br>
-A small API that I keep improving one assignment at a time: from a Python list to Postgres, then login, a search index that took one query from 70 ms to 0.1 ms, and an MCP server so AI apps can use it.<br>
-`Python` `FastAPI` `PostgreSQL` `Redis` `Docker`
+### Right now
 
-Smaller ones: an [event and notification system](https://github.com/ruaa-diab/Task-1) in plain Java, and an [Android trip checklist](https://github.com/ruaa-diab/tripplanner).
-
-## What I work with
-
-| | |
-|---|---|
-| Languages | Java, Python, SQL, C, JavaScript, Dart |
-| Backend | Spring Boot, Spring Security, Django REST Framework, FastAPI |
-| Data | PostgreSQL, MongoDB, MySQL |
-| Machine learning | TensorFlow/Keras, PyTorch, scikit-learn |
-| Testing and tools | JUnit, Mockito, JMeter, Postman, Docker, Git, Ubuntu |
-
-## Now
-
-Building retrieval-augmented generation (RAG) apps in the FlyRank AI internship, and teaching math, physics and computer science at ILM Learning Center, which I've done since 2022.
-
-I'm looking for a backend or AI engineering job, remote or somewhere I can move to.
+I graduated in July 2026. I'm learning to build RAG apps at FlyRank, and I teach math, physics and computer science at ILM Learning Center, where I've been since 2022. I'm looking for a backend or AI engineering job, remote or somewhere I can move to.
 
 [ruaadiab2002@gmail.com](mailto:ruaadiab2002@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ruaa-diab-31a6b332a) · [ruaa-diab.github.io](https://ruaa-diab.github.io)
