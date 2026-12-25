@@ -1,34 +1,50 @@
-<img src="assets/header.svg" width="100%" alt="Ruaa Diab, backend engineer in Ramallah, Palestine. A motion signal runs under the name. When it spikes, the b falls over and a bubble asks: are you okay?">
+# Hi, I'm Ruaa 👋
 
-I write backends in Java and Python. I like the part where the rules get complicated: drivers who have to stop on time, patients who should only see their own records, a device that has to know a fall from someone sitting down hard.
+<img src="assets/typing.svg" alt="Backend developer. Java and Spring Boot. Python, Django and FastAPI. Computer science graduate, Birzeit University">
 
-Every picture below is a project, and it opens the code.
+- I'm from Ramallah, Palestine, and I graduated in computer science in July 2026
+- I'm an AI backend intern at FlyRank, learning to build RAG apps
+- I was a backend intern at Exalt Technologies in summer 2025
+- I teach math, physics and computer science at ILM Learning Center
+- I'm looking for a backend or AI job, remote or somewhere I can move to
+
+## Projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| [Fall detection](projects/fall-detection.md) | My graduation project: a wearable that notices a fall, asks if you're okay, and alerts a caregiver | Python, TensorFlow, FastAPI, ESP32 |
+| [ELD Trip Planner](https://github.com/ruaa-diab/eld-trip-planner) ([live](https://eld-trip-planner-e3wv.vercel.app)) | Plans truck trips under the US driving-hours rules and fills in the daily logs | Django, React |
+| [Autora](https://github.com/ruaa-diab/car-rental) | Car rental platform with a mobile app for customers, employees, managers and admins | Spring Boot, PostgreSQL, Flutter |
+| [Healthcare appointments](https://github.com/ruaa-diab/Smart-Healthcare-Appointment-System) | Clinic backend with 3 roles and 20 permissions, my final project at Exalt | Spring Boot, PostgreSQL, MongoDB, Docker |
+| [Task API](https://github.com/ruaa-diab/task-api) | To-do API with login and search that I'm building at FlyRank | FastAPI, PostgreSQL, Docker |
+| [Event notifications](https://github.com/ruaa-diab/event-notification-system) | My first task at Exalt: design patterns in plain Java | Java, JUnit |
+
+## Languages and tools
 
 <p>
-<a href="projects/fall-detection.md"><img src="assets/fall-detection.svg" width="49%" alt="Wearable fall detection, my graduation project"></a>
-<a href="https://github.com/ruaa-diab/eld-trip-planner"><img src="assets/eld-trip-planner.svg" width="49%" alt="ELD Trip Planner"></a>
-<a href="https://github.com/ruaa-diab/car-rental"><img src="assets/autora.svg" width="49%" alt="Autora, a car rental platform"></a>
-<a href="https://github.com/ruaa-diab/Smart-Healthcare-Appointment-System"><img src="assets/healthcare.svg" width="49%" alt="Smart Healthcare Appointment System"></a>
-<a href="https://github.com/ruaa-diab/task-api"><img src="assets/task-api.svg" width="49%" alt="Task API"></a>
-<a href="https://github.com/ruaa-diab/event-notification-system"><img src="assets/event-notifications.svg" width="49%" alt="Event notification system"></a>
+<img src="assets/icons/java.svg" width="40" height="40" alt="Java" title="Java">&nbsp;
+<img src="assets/icons/python.svg" width="40" height="40" alt="Python" title="Python">&nbsp;
+<img src="assets/icons/javascript.svg" width="40" height="40" alt="JavaScript" title="JavaScript">&nbsp;
+<img src="assets/icons/dart.svg" width="40" height="40" alt="Dart" title="Dart">&nbsp;
+<img src="assets/icons/spring.svg" width="40" height="40" alt="Spring Boot" title="Spring Boot">&nbsp;
+<img src="assets/icons/django.svg" width="40" height="40" alt="Django" title="Django">&nbsp;
+<img src="assets/icons/fastapi.svg" width="40" height="40" alt="FastAPI" title="FastAPI">&nbsp;
+<img src="assets/icons/react.svg" width="40" height="40" alt="React" title="React">&nbsp;
+<img src="assets/icons/flutter.svg" width="40" height="40" alt="Flutter" title="Flutter">&nbsp;
+</p>
+<p>
+<img src="assets/icons/postgresql.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL">&nbsp;
+<img src="assets/icons/mongodb.svg" width="40" height="40" alt="MongoDB" title="MongoDB">&nbsp;
+<img src="assets/icons/mysql.svg" width="40" height="40" alt="MySQL" title="MySQL">&nbsp;
+<img src="assets/icons/tensorflow.svg" width="40" height="40" alt="TensorFlow" title="TensorFlow">&nbsp;
+<img src="assets/icons/pytorch.svg" width="40" height="40" alt="PyTorch" title="PyTorch">&nbsp;
+<img src="assets/icons/docker.svg" width="40" height="40" alt="Docker" title="Docker">&nbsp;
+<img src="assets/icons/git.svg" width="40" height="40" alt="Git" title="Git">&nbsp;
+<img src="assets/icons/junit.svg" width="40" height="40" alt="JUnit" title="JUnit">&nbsp;
+<img src="assets/icons/postman.svg" width="40" height="40" alt="Postman" title="Postman">&nbsp;
 </p>
 
-**[Fall detection](projects/fall-detection.md)** was my graduation project at Birzeit, in a team of three. An ESP32 on the body notices a hard impact, a neural network decides if it was a fall, and the device asks out loud before it alerts anyone. `Python` `TensorFlow` `FastAPI` `C++`
+## Contact
 
-**[ELD Trip Planner](https://github.com/ruaa-diab/eld-trip-planner)** turns the US driving-hours rules into a trip a driver can legally do, then fills in his logbook. The grid in the picture is a real day from it. [Try it](https://eld-trip-planner-e3wv.vercel.app). `Python` `Django` `React`
-
-**[Autora](https://github.com/ruaa-diab/car-rental)** is a car rental platform, 96 endpoints and a 39-screen app for customers, employees, managers and admins. `Java` `Spring Boot` `PostgreSQL` `Flutter`
-
-**[Healthcare appointments](https://github.com/ruaa-diab/Smart-Healthcare-Appointment-System)** was the final project of my internship at Exalt Technologies. The dots in the picture are its real permission table. `Java` `Spring Security` `PostgreSQL` `MongoDB` `Docker`
-
-**[Task API](https://github.com/ruaa-diab/task-api)** grows by one assignment at a time in the FlyRank AI internship. So far: login, a search index, Docker, and an MCP server so AI apps can use it. `Python` `FastAPI` `PostgreSQL` `Redis`
-
-**[Event notifications](https://github.com/ruaa-diab/event-notification-system)** was my first task at Exalt: design patterns in plain Java, with 75 tests. `Java` `JUnit`
-
-There's also a small [Android trip checklist](https://github.com/ruaa-diab/tripplanner).
-
-### Right now
-
-I graduated in July 2026. I'm learning to build RAG apps at FlyRank, and I teach math, physics and computer science at ILM Learning Center, where I've been since 2022. I'm looking for a backend or AI engineering job, remote or somewhere I can move to.
-
-[ruaadiab2002@gmail.com](mailto:ruaadiab2002@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ruaa-diab-31a6b332a) · [ruaa-diab.github.io](https://ruaa-diab.github.io)
+[![Email](https://img.shields.io/badge/Email-ruaadiab2002%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:ruaadiab2002@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ruaa_Diab-0A66C2)](https://www.linkedin.com/in/ruaa-diab-31a6b332a)
