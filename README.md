@@ -19,6 +19,7 @@
 | [Healthcare appointments](https://github.com/ruaa-diab/Smart-Healthcare-Appointment-System) | Clinic backend with 3 roles and 20 permissions, my final project at Exalt | Spring Boot, PostgreSQL, MongoDB, Docker |
 | [Task API](https://github.com/ruaa-diab/task-api) | To-do API with login and search that I'm building at FlyRank | FastAPI, PostgreSQL, Docker |
 | [Event notifications](https://github.com/ruaa-diab/event-notification-system) | My first task at Exalt: design patterns in plain Java | Java, JUnit |
+| [Algorithms](https://github.com/ruaa-diab/algorithms-java) | Shortest routes on an 87,575-city US road map, and a file compressor | Java, JavaFX, JUnit |
 | [Data structures](https://github.com/ruaa-diab/java-data-structures) | Stacks, queues, a sorted list and search trees, with tests | Java, JUnit |
 
 ## Languages and tools
