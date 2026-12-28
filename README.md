@@ -13,7 +13,7 @@
 | Project | What it is | Built with |
 |---|---|---|
 | [Fall detection](https://github.com/ruaa-diab/fall-detection) | My graduation project: a wearable that notices a fall, asks if you're okay, and alerts a caregiver | Python, TensorFlow, FastAPI, ESP32 |
-| [Machine learning projects](https://github.com/ruaa-diab/machine-learning-projects) | Predicting heart failure and diabetes from patient data, and comparing the models | Python, scikit-learn, pandas |
+| [Machine learning projects](https://github.com/ruaa-diab/machine-learning-projects) | Pneumonia from chest X-rays, crop recommendation, heart failure and diabetes | Python, TensorFlow, scikit-learn |
 | [ELD Trip Planner](https://github.com/ruaa-diab/eld-trip-planner) ([live](https://eld-trip-planner-e3wv.vercel.app)) | Plans truck trips under the US driving-hours rules and fills in the daily logs | Django, React |
 | [Autora](https://github.com/ruaa-diab/car-rental) | Car rental platform with a mobile app for customers, employees, managers and admins | Spring Boot, PostgreSQL, Flutter |
 | [Healthcare appointments](https://github.com/ruaa-diab/Smart-Healthcare-Appointment-System) | Clinic backend with 3 roles and 20 permissions, my final project at Exalt | Spring Boot, PostgreSQL, MongoDB, Docker |
