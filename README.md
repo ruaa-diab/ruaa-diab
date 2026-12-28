@@ -1,26 +1,23 @@
 # Hi, I'm Ruaa 👋
 
-<img src="assets/typing.svg" alt="Backend developer. Java and Spring Boot. Python, Django and FastAPI. Computer science graduate, Birzeit University">
+<img src="assets/typing.svg" alt="Backend and AI software engineer. Java and Spring Boot. Python, Django and FastAPI. Computer science graduate, Birzeit University">
 
-- I'm from Ramallah, Palestine, and I graduated in computer science in July 2026
-- I'm an AI backend intern at FlyRank, learning to build RAG apps
-- I was a backend intern at Exalt Technologies in summer 2025
-- I teach math, physics and computer science at ILM Learning Center
-- I'm looking for a backend or AI job, remote or somewhere I can move to
+I'm a computer science graduate from Ramallah, Palestine. I'm an AI backend intern at FlyRank, I was a backend intern at Exalt Technologies, and I teach math, physics and computer science.
+
+I'm looking for a backend or AI job, remote or somewhere I can move to. The stories behind these projects are on [my site](https://ruaa-diab.github.io).
 
 ## Projects
 
 | Project | What it is | Built with |
 |---|---|---|
-| [Fall detection](https://github.com/ruaa-diab/fall-detection) | My graduation project: a wearable that notices a fall, asks if you're okay, and alerts a caregiver | Python, TensorFlow, FastAPI, ESP32 |
-| [Machine learning projects](https://github.com/ruaa-diab/machine-learning-projects) | Pneumonia from chest X-rays, crop recommendation, heart failure and diabetes | Python, TensorFlow, scikit-learn |
+| [Healthcare appointments](https://github.com/ruaa-diab/Smart-Healthcare-Appointment-System) | Clinic backend that gives a slot to one patient, even when 50 ask for it at once | Spring Boot, PostgreSQL, MongoDB, Docker |
+| [Fall detection](https://github.com/ruaa-diab/fall-detection) | A wearable that notices a fall, asks if you're okay, and alerts a caregiver | TensorFlow, FastAPI, ESP32 |
 | [ELD Trip Planner](https://github.com/ruaa-diab/eld-trip-planner) ([live](https://eld-trip-planner-e3wv.vercel.app)) | Plans truck trips under the US driving-hours rules and fills in the daily logs | Django, React |
-| [Autora](https://github.com/ruaa-diab/car-rental) | Car rental platform with a mobile app for customers, employees, managers and admins | Spring Boot, PostgreSQL, Flutter |
-| [Healthcare appointments](https://github.com/ruaa-diab/Smart-Healthcare-Appointment-System) | Clinic backend with 3 roles and 20 permissions, my final project at Exalt | Spring Boot, PostgreSQL, MongoDB, Docker |
-| [Task API](https://github.com/ruaa-diab/task-api) | To-do API with login and search that I'm building at FlyRank | FastAPI, PostgreSQL, Docker |
-| [Event notifications](https://github.com/ruaa-diab/event-notification-system) | My first task at Exalt: design patterns in plain Java | Java, JUnit |
-| [Algorithms](https://github.com/ruaa-diab/algorithms-java) | Shortest routes on an 87,575-city US road map, and a file compressor | Java, JavaFX, JUnit |
-| [Data structures](https://github.com/ruaa-diab/java-data-structures) | Stacks, queues, a sorted list and search trees, with tests | Java, JUnit |
+| [Autora](https://github.com/ruaa-diab/car-rental) | Car rental platform with an app for customers, employees, managers and admins | Spring Boot, PostgreSQL, Flutter |
+| [Pneumonia X-rays](https://github.com/ruaa-diab/pneumonia-xray-cnn) | A convolutional network that finds pneumonia in chest X-rays | TensorFlow |
+| [Algorithms](https://github.com/ruaa-diab/algorithms-java) | Shortest routes on an 87,575-city US map, and a file compressor | Java, JavaFX |
+
+Smaller ones: [task API](https://github.com/ruaa-diab/task-api), [machine learning](https://github.com/ruaa-diab/machine-learning-projects), [event notifications](https://github.com/ruaa-diab/event-notification-system), [data structures](https://github.com/ruaa-diab/java-data-structures) and [an Android trip checklist](https://github.com/ruaa-diab/tripplanner).
 
 ## Languages and tools
 
@@ -51,3 +48,4 @@
 
 [![Email](https://img.shields.io/badge/Email-ruaadiab2002%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:ruaadiab2002@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ruaa_Diab-0A66C2)](https://www.linkedin.com/in/ruaa-diab-31a6b332a)
+[![Website](https://img.shields.io/badge/Website-ruaa--diab.github.io-5a189a)](https://ruaa-diab.github.io)
