@@ -13,7 +13,7 @@ I'm looking for a backend or AI job, remote or somewhere I can move to. The stor
 | [Healthcare appointments](https://github.com/ruaa-diab/Smart-Healthcare-Appointment-System) | Clinic backend that gives a slot to one patient, even when 50 ask for it at once | Spring Boot, PostgreSQL, MongoDB, Docker |
 | [Fall detection](https://github.com/ruaa-diab/fall-detection) | A wearable that notices a fall, asks if you're okay, and alerts a caregiver | TensorFlow, FastAPI, ESP32 |
 | [ELD Trip Planner](https://github.com/ruaa-diab/eld-trip-planner) ([live](https://eld-trip-planner-e3wv.vercel.app)) | Plans truck trips under the US driving-hours rules and fills in the daily logs | Django, React |
-| [Autora](https://github.com/ruaa-diab/car-rental) | Car rental platform with an app for customers, employees, managers and admins | Spring Boot, PostgreSQL, Flutter |
+| [Autora](https://github.com/ruaa-diab/car-rental) | Car rental platform with a mobile app. The last car goes to one customer, even when 50 book it together | Spring Boot, PostgreSQL, Flutter |
 | [Pneumonia X-rays](https://github.com/ruaa-diab/pneumonia-xray-cnn) | A convolutional network that finds pneumonia in chest X-rays | TensorFlow |
 | [Algorithms](https://github.com/ruaa-diab/algorithms-java) | Shortest routes on an 87,575-city US map, and a file compressor | Java, JavaFX |
 
